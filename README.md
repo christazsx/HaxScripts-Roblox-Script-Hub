@@ -1,7 +1,7 @@
-🚀 Universal Roblox Script Hub
+🚀 HaxScripts Roblox Script Hub
 
 <p align="center">
-<b>A Universal Roblox Script Hub for Multiple Games</b>
+<b>A HaxScripts Roblox Script Hub for Multiple Games</b>
 <br>
 Supporting Trucking Empire 2, Roanoke VA RP, and Teen Titans Battlegrounds.
 </p>
@@ -14,7 +14,7 @@ Supporting Trucking Empire 2, Roanoke VA RP, and Teen Titans Battlegrounds.
 
 📌 About
 
-Welcome to Universal Roblox Script Hub, a multi-game script collection designed to provide convenient gameplay tools, automation features, and enhanced experiences across various Roblox games.
+Welcome to HaxScripts Roblox Script Hub, a multi-game script collection designed to provide convenient gameplay tools, automation features, and enhanced experiences across various Roblox games.
 
 Whether you're looking for automation, easier progression, or additional gameplay functionality, this hub brings supported features together in one place.
 
@@ -78,7 +78,7 @@ If you find this project useful:
 💡 Suggest new features and supported games.
 
 <p align="center">
-<b>🚀 UNIVERSAL ROBLOX SCRIPT HUB</b>
+<b>🚀 HaxScripts ROBLOX SCRIPT HUB</b>
 <br>
 <i>One Hub. Multiple Games. Endless Possibilities.</i>
 </p>
