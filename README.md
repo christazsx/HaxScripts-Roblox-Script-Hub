@@ -1,62 +1,93 @@
-🚀 Universal Roblox Script Hub
 
-One Hub. Multiple Games. Endless Possibilities.
+<div align="center">
 
-A multi-game Roblox Script Hub featuring gameplay automation, useful tools, and enhancements for several popular Roblox experiences.
+# 🚀 Universal Roblox Script Hub
 
-<p align="center">
+**One Hub. Multiple Games. Endless Possibilities.**
 
-</p>
+A multi-game Roblox script hub featuring gameplay tools and enhancements for popular Roblox experiences.
 
-📥 Loadstring / Script
+![Roblox](https://img.shields.io/badge/Platform-Roblox-red?style=for-the-badge)
+![Lua](https://img.shields.io/badge/Language-Lua-blue?style=for-the-badge)
+![Multi Game](https://img.shields.io/badge/Support-Multiple%20Games-purple?style=for-the-badge)
 
-Copy the script below and use it in your supported environment.
+</div>
 
-lua
+---
+
+## 📥 Script Loader
+
+Copy the loadstring below:
+
+```lua
 loadstring(game:HttpGet("https://key.haxscripts.com/loader.lua"))()
+```
 
-🎮 Supported Games
-Game	Status
-🚛 Trucking Empire 2	⭐ Featured
-🚔 Roanoke VA RP	✅ Supported
-🦸 Teen Titans Battlegrounds	✅ Supported
-🚛 Trucking Empire 2
+---
 
-Our main supported experience! Get access to useful trucking tools and gameplay automation.
+## 🎮 Supported Games
 
-✨ Features
-Feature	Description
-💰 Auto Get Money	Automates in-game money collection.
-🌾 Auto Farm	Helps automate farming and progression.
-🔧 Truck Modification	Truck customization and modification tools.
-📍 Teleport	Convenient transportation between locations.
+| Game | Status |
+|:---|:---:|
+| 🚛 Trucking Empire 2 | ⭐ Featured |
+| 🚔 Roanoke VA RP | ✅ Supported |
+| 🦸 Teen Titans Battlegrounds | ✅ Supported |
 
-More Trucking Empire 2 features coming soon!
+---
 
-⚙️ Hub Highlights
-🎮 Multiple Roblox game support.
-🚀 Convenient gameplay enhancements.
-💰 Automation and farming functionality.
-🔧 Truck customization tools.
-📍 Teleportation functionality.
-🔄 Future game support and improvements.
-📖 Installation & Usage
-Copy the loadstring from the section above.
-Open your supported Roblox experience.
-Follow the setup instructions for your environment.
-Access the available features through the script hub.
-🗺️ Roadmap
-Trucking Empire 2 support
-Auto Get Money
-Auto Farm
-Truck Modification
-Teleport
-Roanoke VA RP support
-Teen Titans Battlegrounds support
-Additional game support
-New gameplay features
-More improvements and optimizations
-⚠️ Disclaimer
+## 🚛 Trucking Empire 2
+
+Our featured supported game! Access a collection of trucking tools and gameplay automation features.
+
+### ✨ Available Features
+
+| Feature | Description |
+|:---|:---|
+| 💰 Auto Get Money | Automates in-game money collection. |
+| 🌾 Auto Farm | Helps automate farming and progression. |
+| 🔧 Truck Modification | Truck customization and modification tools. |
+| 📍 Teleport | Convenient transportation between locations. |
+
+> More Trucking Empire 2 features coming soon!
+
+---
+
+## ⚙️ Hub Features
+
+- 🎮 Multiple Roblox game support
+- 🚀 Convenient gameplay enhancements
+- 💰 Automation and farming functionality
+- 🔧 Truck customization tools
+- 📍 Teleportation functionality
+- 🔄 Future game support and improvements
+
+---
+
+## 📖 Installation & Usage
+
+1. Copy the script loader from above.
+2. Open your supported Roblox experience.
+3. Follow the setup instructions for your environment.
+4. Access the available features through the hub.
+
+---
+
+## 🗺️ Development Roadmap
+
+- [x] Trucking Empire 2 support
+- [x] Auto Get Money
+- [x] Auto Farm
+- [x] Truck Modification
+- [x] Teleport
+- [x] Roanoke VA RP support
+- [x] Teen Titans Battlegrounds support
+- [ ] Additional game support
+- [ ] New gameplay features
+- [ ] Further improvements
+
+---
+
+## ⚠️ Disclaimer
 
 This project is intended for educational and entertainment purposes.
 
@@ -64,19 +95,23 @@ Use scripts responsibly and respect the rules and terms of service of Roblox and
 
 This project is not affiliated with, endorsed by, or officially connected to Roblox or the developers of the supported games.
 
-⭐ Support the Project
+---
 
-Enjoying the Script Hub?
+## ⭐ Support the Project
 
-⭐ Star this repository.
-👀 Watch for future updates.
-🔗 Share it with other Roblox players.
-💡 Suggest new features and supported games.
+If you enjoy this project:
 
-<p align="center">
+- ⭐ Star the repository.
+- 👀 Watch for future updates.
+- 🔗 Share with other Roblox players.
+- 💡 Suggest new features and supported games.
 
-🚀 UNIVERSAL ROBLOX SCRIPT HUB
+---
 
-One Hub. Multiple Games. Endless Possibilities.
+<div align="center">
 
-</p>
+### 🚀 UNIVERSAL ROBLOX SCRIPT HUB
+
+**One Hub. Multiple Games. Endless Possibilities.**
+
+</div>
