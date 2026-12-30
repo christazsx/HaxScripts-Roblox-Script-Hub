@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# 🚀 Universal Roblox Script Hub
+# 🚀 HaxScripts Roblox Script Hub
 
 **One Hub. Multiple Games. Endless Possibilities.**
 
@@ -110,7 +110,7 @@ If you enjoy this project:
 
 <div align="center">
 
-### 🚀 UNIVERSAL ROBLOX SCRIPT HUB
+### 🚀 HaxScripts ROBLOX SCRIPT HUB
 
 **One Hub. Multiple Games. Endless Possibilities.**
 
